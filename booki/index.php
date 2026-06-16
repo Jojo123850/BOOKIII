@@ -136,15 +136,13 @@ foreach($hebergements as $id =>$value):
         if ($count >=3) break;
         $count ++;    
             ?>
-
             <article>
                 <a href="single_hebergement.php?id=<?= $id ?>">
                     <img src="<?= $value["img"] ?>" alt="<?= $value["title"] ?>">
                     <div class="infozone">
-                        <div>
                             <h3><?= $value["title"] ?></h3>
                             <p><?= $value["descr"] ?></p>
-                        </div>
+                      
                         <div class="rating">
                             <?php for ($i = 1; $i <= 5; $i++): ?>
                                 <?php if ($i <= $value["rating"]): ?>

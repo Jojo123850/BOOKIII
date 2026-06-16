@@ -156,11 +156,6 @@ background-image:url(../img/Parcnational.jpg) ;
 background-size: cover;
 background-repeat: no-repeat;
 
-
-}
-a{
-     margin-top: 30px;
-
 }
 .bouton2{
     border: none;
@@ -171,7 +166,7 @@ a{
     border: 1px solid #f2f2f2;
     color: #0065FC;
     padding: 12px;
-    margin-top: 30px;
+
     margin-bottom: 30px;
     list-style: none;
     text-decoration: none;
@@ -385,7 +380,7 @@ aside article{
     background-color: #fff;
     border-radius: 20px;
     padding: 4px;
-    margin-bottom: 30px;
+     margin-bottom: 30px; 
 }
 
 aside a:hover img{
